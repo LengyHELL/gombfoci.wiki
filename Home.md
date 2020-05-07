@@ -20,11 +20,11 @@ A fájlok:
         * [updateMenu](####updateMenu) objektum
         * [drawMenu](####drawMenu) objektum
     * [objects.js](##objects.js)
-        * [Ball][####Ball] objektum
-        * [Rect][####Rect] objektum
-        * [overlap][####overlap] függvény
-        * [ballToBall][####ballToBall] függvény
-        * [ballToRect][####ballToRect] függvény
+        * [Ball](####Ball) objektum
+        * [Rect](####Rect) objektum
+        * [overlap](####overlap) függvény
+        * [ballToBall](####ballToBall) függvény
+        * [ballToRect](####ballToRect) függvény
     * [vector.js](##vector.js)
         * [Vector](####Vector) objektum
         * [magn](####Vector) függvény
